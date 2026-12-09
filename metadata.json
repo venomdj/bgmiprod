@@ -1,0 +1,6 @@
+{
+  "name": "XR Production Studio",
+  "description": "BGMI esports live-broadcast production admin panel, tournament unit organizer, operator console, and real-time WebSocket OBS overlay engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
