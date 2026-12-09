@@ -269,13 +269,18 @@ export default function App() {
           })}
         </nav>
 
-        {/* WebSocket Sync Status Footer (Real connection state only) */}
+        {/* Sync Status Footer (Real transport state only) */}
         <div className="p-4 border-t border-white/10 flex items-center justify-between text-xs">
           <div className="flex items-center gap-2 text-slate-300">
             {connection === 'connected' ? (
               <>
                 <Wifi className="w-3.5 h-3.5 text-emerald-400" />
                 <span>WebSocket Synced</span>
+              </>
+            ) : connection === 'local' ? (
+              <>
+                <Wifi className="w-3.5 h-3.5 text-[#1fd0e8]" />
+                <span>Local Browser Sync</span>
               </>
             ) : (
               <>
